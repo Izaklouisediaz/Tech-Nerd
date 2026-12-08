@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Discount</title>
+	<style>
+		*{
+			margin: 0;
+		}
+		.navi{
+			display: flex;
+			background-color: black;
+			justify-content: space-between;
+			padding: 10px;
+		}
+		.navi h2{
+			color: lightpink;
+
+		}
+		.navi a{
+			color: lightpink;
+			text-decoration: none;
+			padding-inline: 10px;
+		}
+		.navi input{
+			width: 23%;
+			border: 2px solid lightpink;
+			border-radius: 30px;
+		}
+		.link{
+			margin-left: 10px;
+		}
+		.link button{
+			background-color: beige;
+			border: 1px solid hotpink;
+			border-radius: 10px;
+			height: 30px;
+			width: 70px;
+			color: hotpink;
+		}
+		.link a:hover{
+			transition: 0.5s;
+			color: gold;
+			background-color: hotpink;
+			font-size: 19px;
+			border-radius: 10px;
+			box-shadow: 1px 2px 3px palegoldenrod;
+			font-size: 17px;
+		}
+		.link button:hover{
+			background-color: #FA8FD1;
+			color: #7D004D;
+			transition: 0.5s;
+			width: 90px;
+		}
+		input{
+			background-color: ghostwhite;
+			padding: 5px;
+			border: 3px #FF8AD2;
+		}
+		.promo-banner {
+  background-color: #1a1a1a;
+  padding: 55px 20px;
+  text-align: center;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.promo-content {
+  max-width: 800px;
+  margin: auto;
+}
+
+.badge {
+  background-color: #ff2a85;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.promo-content h1 {
+  font-size: 38px;
+  color: #ffffff;
+  margin: 15px 0 12px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #b0b0b0;
+}
+
+.code-box {
+  display: inline-block;
+  background-color: #2a1420;
+  color: #ff75b5;
+  border: 1px dashed #ff2a85;
+  padding: 2px 10px;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.deals-container {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+.deals-container h2 {
+  text-align: center;
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 30px;
+}
+
+.deals-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.deal-card {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 28px;
+  flex: 1;
+  min-width: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.featured-card {
+  border: 2px solid #ff2a85;
+  box-shadow: 0 0 15px rgba(255, 42, 133, 0.25);
+}
+
+.discount-tag {
+  display: inline-block;
+  width: fit-content;
+  background-color: #ff2a85;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 10px;
+  border-radius: 4px;
+  margin-bottom: 14px;
+}
+
+.deal-card h3 {
+  font-size: 22px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.deal-desc {
+  color: #b0b0b0;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.price-row {
+  margin-bottom: 20px;
+}
+
+.old-price {
+  color: #888888;
+  text-decoration: line-through;
+  font-size: 16px;
+  margin-right: 10px;
+}
+
+.new-price {
+  color: #ff75b5;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  background-color: #ff2a85;
+  color: #ffffff;
+  padding: 12px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #d81b6f;
+}
+
+.rules-section {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+}
+
+.rules-box {
+  background-color: #1a1a1a;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.rules-box h2 {
+  font-size: 20px;
+  color: #ff75b5;
+  margin-bottom: 12px;
+}
+
+.rules-list {
+  padding-left: 20px;
+  color: #cccccc;
+}
+
+.rules-list li {
+  margin-bottom: 8px;
+}
+    .footer-container {
+  width: 100%;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  padding: 60px 40px 20px;
+  border-top: 1px solid #222222;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 180px;
+}
+.brand-col {
+  flex: 1.5;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff2a75;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.footer-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 18px;
+  position: relative;
+}
+  .contact{
+    display: flex;
+    justify-content: space-between;
+  }
+    .footer-container {
+  width: 100%;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  padding: 60px 40px 20px;
+  border-top: 1px solid #222222;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 180px;
+}
+
+.brand-col {
+  flex: 1.5;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff2a75;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.footer-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+  .contact{
+    display: flex;
+    justify-content: space-between;
+  }
+	</style>
+</head>
+<body>
+
+	<div class="navi">
+		<div>
+			<h2>TechNerd</h2>
+		</div>
+		<input type="text" name="searchbox" placeholder="Search...">
+	<div class="link">
+			<a href="TechNerd.html">Home</a>
+			<a href="LaptopTechNerd.html">Laptop</a>
+			<a href="DesktopTechNerd.html">Desktop</a>
+			<a href="AdminTN.html">Admin Page</a>
+			<a href="Discount.html">Discount</a>
+			<a href="cart.html"><button>🛒Cart</button></a>
+	</div>
+</div><br>
+
+		<div class="promo-banner">
+    <div class="promo-content">
+      <span class="badge">Limited Time Offer</span>
+      <h1>Save Up to $400 on Gaming Desktops</h1>
+      <p class="subtitle">Use promo code <span class="code-box">PINKPC20</span> at checkout or grab a bundle deal below.</p>
+    </div>
+  </div>
+
+  <!-- Discount Cards Grid -->
+  <div class="deals-container">
+    <h2>Active Discounts & Bundles</h2>
+    <div class="deals-grid">
+
+    	<div class="deal-card">
+        <div class="discount-tag">-15% OFF</div>
+        <h3>Apex Horizon Starter</h3>
+        <p class="deal-desc">Great for 1080p & 1440p gaming with fast DDR5 memory and smooth frame rates.</p>
+        <div class="price-row">
+          <span class="old-price">$1,499.00</span>
+          <span class="new-price">$1,274.00</span>
+        </div>
+        <a href="cart.html" class="btn">Claim Deal</a>
+      </div>
+
+      <!-- Deal 2 (Featured) -->
+      <div class="deal-card featured-card">
+        <div class="discount-tag">BEST VALUE</div>
+        <h3>Horizon + Monitor Bundle</h3>
+        <p class="deal-desc">Includes the Apex Horizon PC plus a 24-inch 165Hz gaming monitor and keyboard.</p>
+        <div class="price-row">
+          <span class="old-price">$1,899.00</span>
+          <span class="new-price">$1,549.00</span>
+        </div>
+        <a href="cart.html" class="btn">Get Bundle</a>
+      </div>
+
+      	<div class="deal-card">
+        <div class="discount-tag">SAVE $400</div>
+        <h3>Apex Horizon Pro</h3>
+        <p class="deal-desc">High-end workstation and 4K gaming rig with extra storage and heavy-duty cooling.</p>
+        <div class="price-row">
+          <span class="old-price">$2,899.00</span>
+          <span class="new-price">$2,499.00</span>
+        </div>
+        <a href="cart.html" class="btn">Claim Deal</a>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="rules-section">
+    <div class="rules-box">
+      <h2>Discount Terms</h2>
+      <ul class="rules-list">
+        <li>Discounts apply while promotional stock lasts.</li>
+        <li>Promo codes cannot be combined with bundle markdowns.</li>
+        <li>Every discounted desktop still includes a 2-year hardware warranty.</li>
+      </ul>
+    </div>
+  </div><br><br>
+
+    <div class="footer-container">
+  <div class="footer-content">
+    <div class="footer-col brand-col">
+      <div class="footer-logo">TechNerd</div>
+      <div class="footer-description">
+        Your one-stop destination for high-performance setups, gaming gear, and exclusive store rewards.<br><br>
+        <div class="contact">
+        <div> 
+        <p>Contact Us - O90001021</p></div>
+        <div>Message Us - TechNerd Official Tiktok/Facebook</div>
+        <div>Email Us - TechNerd20XXofficial@gmail.com</div>
+        </div>
+      </div>
+
+</body>
+</html>

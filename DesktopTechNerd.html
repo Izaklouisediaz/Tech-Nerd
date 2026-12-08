@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Desktops</title>
+	<style>
+		*{
+			margin: 0;
+		}
+		.navi{
+			display: flex;
+			background-color: black;
+			justify-content: space-between;
+			padding: 10px;
+		}
+		.navi h2{
+			color: lightpink;
+
+		}
+		.navi a{
+			color: lightpink;
+			text-decoration: none;
+			padding-inline: 10px;
+		}
+		.navi input{
+			width: 23%;
+			border: 2px solid lightpink;
+			border-radius: 30px;
+		}
+		.link{
+			margin-left: 10px;
+		}
+		.link button{
+			background-color: beige;
+			border: 1px solid hotpink;
+			border-radius: 10px;
+			height: 30px;
+			width: 70px;
+			color: hotpink;
+		}
+		.link a:hover{
+			transition: 0.5s;
+			color: gold;
+			background-color: hotpink;
+			font-size: 19px;
+			border-radius: 10px;
+			box-shadow: 1px 2px 3px palegoldenrod;
+			font-size: 17px;
+		}
+		.link button:hover{
+			background-color: #FA8FD1;
+			color: #7D004D;
+			transition: 0.5s;
+			width: 90px;
+		}
+		input{
+			background-color: ghostwhite;
+			padding: 5px;
+			border: 3px #FF8AD2;
+		}
+		.hero {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 300px;
+}
+
+.badge {
+  background-color: #ff2a85;
+  color: #ffffff;
+  padding: 4px 12px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.hero-content h1 {
+  font-size: 40px;
+  margin: 15px 0 10px;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #b0b0b0;
+  margin-bottom: 20px;
+}
+
+.price-tag {
+  font-size: 36px;
+  font-weight: bold;
+  color: #ff2a85;
+  margin-bottom: 20px;
+}
+
+.hero-image {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-image img {
+  width: 100%;
+  border-radius: 8px;
+  display: block;
+  border: 2px solid #ff2a85;
+  box-shadow: 0 0 15px rgba(255, 42, 133, 0.3);
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff2a85;
+  color: #ffffff;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #d81b6f;
+}
+
+.btn-large {
+  padding: 16px 36px;
+  font-size: 18px;
+}
+
+.features {
+  background-color: #1a1a1a;
+  padding: 60px 20px;
+  text-align: center;
+  border-top: 1px solid #2a2a2a;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.features h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.feature-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.feature-card {
+  background-color: #242424;
+  padding: 24px;
+  border-radius: 8px;
+  flex: 1;
+  min-width: 250px;
+  border: 1px solid #333333;
+}
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  color: #ff75b5;
+}
+
+.feature-card p {
+  color: #cccccc;
+}
+
+.specs {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.specs h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #333333;
+}
+
+th, td {
+  padding: 14px 20px;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+th {
+  background-color: #ff2a85;
+  color: #ffffff;
+}
+
+td {
+  color: #dddddd;
+}
+
+.checkout {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #1a1a1a;
+  border-top: 1px solid #2a2a2a;
+}
+
+.checkout h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.checkout p {
+  color: #b0b0b0;
+  margin-bottom: 25px;
+}
+.footer-container {
+  width: 100%;
+  background-color: #0b0b0b;
+  color: #ffffff;
+  padding: 60px 40px 20px;
+  border-top: 1px solid #222222;
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+.footer-col {
+  flex: 1;
+  min-width: 180px;
+}
+
+.brand-col {
+  flex: 1.5;
+  min-width: 250px;
+}
+
+.footer-logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff2a75;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.footer-description {
+  font-size: 0.9rem;
+  color: #a1a1aa;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+.footer-heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 18px;
+  position: relative;
+}
+
+	.contact{
+		display: flex;
+		justify-content: space-between;
+	}
+
+	</style>
+</head>
+<body>
+	<div class="navi">
+		<div>
+			<h2>TechNerd</h2>
+		</div>
+		<input type="text" name="searchbox" placeholder="Search...">
+	<div class="link">
+			<a href="TechNerd.html">Home</a>
+			<a href="LaptopTechNerd.html">Laptop</a>
+			<a href="DesktopTechNerd.html">Desktop</a>
+			<a href="AdminTN.html">Admin Page</a>
+			<a href="Discount.html">Discount</a>
+			<a href="cart.html"><button>🛒Cart</button></a>
+	</div>
+</div><br>
+
+		<div class="hero">
+    <div class="hero-content">
+      <span class="badge">New Release</span>
+      <h1>Apex Horizon PC</h1>
+      <p class="subtitle">Built for high-performance gaming, streaming, and content creation.</p>
+      <div class="price-tag">$1,499.00</div>
+      <a href="#buy" class="btn btn-primary">Buy Now</a>
+    </div>
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80" alt="Gaming Desktop PC Setup">
+    </div>
+  </div>
+
+  		<div id="features" class="features">
+    <h2>Why Choose Apex Horizon?</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Ultra Performance</h3>
+        <p>Powered by top-tier hardware designed to run modern titles smoothly at high frame rates.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Advanced Cooling</h3>
+        <p>Dual liquid cooling system keeps temperatures low even during long gaming sessions.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Clean Aesthetics</h3>
+        <p>Tempered glass panel with customizable RGB lighting to match your setup workspace.</p>
+      </div>
+    </div>
+  </div>
+
+
+  		<div id="specs" class="specs">
+    <h2>System Specifications</h2>
+    <table>
+      <tr>
+        <th>Component</th>
+        <th>Details</th>
+      </tr>
+      <tr>
+        <td>Processor (CPU)</td>
+        <td>Intel Core i7-14700K (14th Gen)</td>
+      </tr>
+      <tr>
+        <td>Graphics (GPU)</td>
+        <td>NVIDIA GeForce RTX 4070 Super 12GB</td>
+      </tr>
+      <tr>
+        <td>Memory (RAM)</td>
+        <td>32GB DDR5 5600MHz</td>
+      </tr>
+      <tr>
+        <td>Storage</td>
+        <td>2TB NVMe M.2 SSD</td>
+      </tr>
+      <tr>
+        <td>Power Supply</td>
+        <td>850W 80+ Gold Certified</td>
+      </tr>
+      <tr>
+        <td>Operating System</td>
+        <td>Windows 11 Home</td>
+      </tr>
+    </table>
+  </div>
+
+  		<div id="buy" class="checkout">
+    <h2>Get Yours Today</h2>
+    <p>Free standard shipping on all orders. 2-year hardware warranty included.</p>
+    <a href="LaptopTechNerd.html" class="btn btn-large">Check out laptops</a>
+  </div><br><br><br>
+
+  		<div class="footer-container">
+  <div class="footer-content">
+    <div class="footer-col brand-col">
+      <div class="footer-logo">TechNerd</div>
+      <div class="footer-description">
+        Your one-stop destination for high-performance setups, gaming gear, and exclusive store rewards.<br><br>
+        <div class="contact">
+        <div>	<br>
+        <p>Contact Us - O90001021</p></div>
+        <div>Message Us - TechNerd Official Tiktok/Facebook</div>
+        <div>Email Us - TechNerd20XXofficial@gmail.com</div>
+        </div>
+      </div>
+
+</body>
+</html>

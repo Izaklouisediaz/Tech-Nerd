@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Admin Page</title>
+	<style>
+		*{
+			margin: 0;
+		}
+		.navi{
+			display: flex;
+			background-color: black;
+			justify-content: space-between;
+			padding: 10px;
+		}
+		.navi h2{
+			color: lightpink;
+
+		}
+		.navi a{
+			color: lightpink;
+			text-decoration: none;
+			padding-inline: 10px;
+		}
+		.navi input{
+			width: 23%;
+			border: 2px solid lightpink;
+			border-radius: 30px;
+		}
+		.link{
+			margin-left: 10px;
+		}
+		.link button{
+			background-color: beige;
+			border: 1px solid hotpink;
+			border-radius: 10px;
+			height: 30px;
+			width: 70px;
+			color: hotpink;
+		}
+		.link a:hover{
+			transition: 0.5s;
+			color: gold;
+			background-color: hotpink;
+			font-size: 19px;
+			border-radius: 10px;
+			box-shadow: 1px 2px 3px palegoldenrod;
+			font-size: 17px;
+		}
+		.link button:hover{
+			background-color: #FA8FD1;
+			color: #7D004D;
+			transition: 0.5s;
+			width: 90px;
+		}
+		input{
+			background-color: ghostwhite;
+			padding: 5px;
+			border: 3px #FF8AD2;
+		}
+		.dashboard-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  gap: 30px;
+}
+
+.sidebar {
+  width: 220px;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  padding: 20px 0;
+  height: fit-content;
+}
+
+.sidebar-menu {
+  list-style: none;
+}
+
+.sidebar-menu li a {
+  display: block;
+  padding: 12px 20px;
+  color: #cccccc;
+  text-decoration: none;
+  font-weight: bold;
+  border-left: 4px solid transparent;
+}
+
+.sidebar-menu li a:hover,
+.sidebar-menu li.active a {
+  color: #ffffff;
+  background-color: #242424;
+  border-left-color: #ff2a85;
+}
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.stats-grid {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background-color: #1a1a1a;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  flex: 1;
+  min-width: 200px;
+}
+
+.stat-title {
+  color: #b0b0b0;
+  font-size: 14px;
+}
+
+.stat-value {
+  font-size: 30px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 8px 0;
+}
+
+.stat-sub {
+  font-size: 12px;
+  color: #888888;
+}
+
+.text-pink {
+  color: #ff75b5;
+}
+
+
+.content-box {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  border: 1px solid #333333;
+  padding: 20px;
+}
+
+.box-header {
+  margin-bottom: 15px;
+}
+
+.box-header h2 {
+  font-size: 20px;
+  color: #ffffff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+th {
+  background-color: #242424;
+  color: #ff75b5;
+}
+
+td {
+  color: #dddddd;
+  font-size: 14px;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-completed {
+  background-color: #1b4d2e;
+  color: #75f7a4;
+}
+
+.status-pending {
+  background-color: #5c4308;
+  color: #ffd275;
+}
+
+.status-shipped {
+  background-color: #3b1b4d;
+  color: #e375f7;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #ff2a85;
+  color: #ffffff;
+  padding: 8px 18px;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background-color: #d81b6f;
+}
+
+.btn-small {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+	</style>
+</head>
+<body>
+	<div class="navi">
+		<div>
+			<h2>TechNerd</h2>
+		</div>
+		<input type="text" name="searchbox" placeholder="Search...">
+	<div class="link">
+			<a href="TechNerd.html">Home</a>
+			<a href="LaptopTechNerd.html">Laptop</a>
+			<a href="DesktopTechNerd.html">Desktop</a>
+			<a href="AdminTN.html">Admin Page</a>
+			<a href="Discount.html">Discount</a>
+			<a href="cart.html"><button>🛒Cart</button></a>
+	</div>
+</div><br>
+
+		<div class="dashboard-container">
+
+  
+    <div class="sidebar">
+      <ul class="sidebar-menu">
+        <li class="active"><a href="#dashboard">Dashboard</a></li>
+        <li><a href="#orders">Orders</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#inventory">Inventory</a></li>
+        <li><a href="#settings">Settings</a></li>
+      </ul>
+    </div>
+
+
+    <div class="main-content">
+
+  
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-title">Total Sales</div>
+          <div class="stat-value">$24,480</div>
+          <div class="stat-sub text-pink">+12% this month</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-title">Total Orders</div>
+          <div class="stat-value">16</div>
+          <div class="stat-sub">3 pending shipment</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-title">Units Available</div>
+          <div class="stat-value">42</div>
+          <div class="stat-sub text-pink">Apex Horizon Stock</div>
+        </div>
+      </div>
+
+      <div class="content-box">
+        <div class="box-header">
+          <h2>Recent Orders</h2>
+        </div>
+        <table>
+          <tr>
+            <th>Order ID</th>
+            <th>Customer</th>
+            <th>Product</th>
+            <th>Price</th>
+            <th>Status</th>
+          </tr>
+          <tr>
+            <td>#TF-1092</td>
+            <td>Sarah Jenkins</td>
+            <td>Apex Horizon PC</td>
+            <td>$1,499.00</td>
+            <td><span class="status-badge status-completed">Completed</span></td>
+          </tr>
+          <tr>
+            <td>#TF-1093</td>
+            <td>Marcus Vance</td>
+            <td>Apex Horizon PC</td>
+            <td>$1,499.00</td>
+            <td><span class="status-badge status-pending">Processing</span></td>
+          </tr>
+          <tr>
+            <td>#TF-1094</td>
+            <td>Elena Rostova</td>
+            <td>Apex Horizon PC</td>
+            <td>$1,499.00</td>
+            <td><span class="status-badge status-pending">Processing</span></td>
+          </tr>
+          <tr>
+            <td>#TF-1095</td>
+            <td>David Miller</td>
+            <td>Apex Horizon PC</td>
+            <td>$1,499.00</td>
+            <td><span class="status-badge status-shipped">Shipped</span></td>
+          </tr>
+        </table>
+      </div>
+
+ 
+      <div class="content-box">
+        <div class="box-header">
+          <h2>Desktop Product Listing</h2>
+        </div>
+        <table>
+          <tr>
+            <th>Item Name</th>
+            <th>GPU</th>
+            <th>Stock Status</th>
+            <th>Price</th>
+          </tr>
+          <tr>
+            <td>Apex Horizon PC (Standard)</td>
+            <td>RTX 4070 Super</td>
+            <td>30 Units</td>
+            <td>$1,499.00</td>
+          </tr>
+          <tr>
+            <td>Apex Horizon Pro (Extreme)</td>
+            <td>RTX 4090 24GB</td>
+            <td>12 Units</td>
+            <td>$2,899.00</td>
+          </tr>
+        </table>
+      </div>
+
+    </div>
+  </div>
+
+
+  	
+
+</body>
+</html>
